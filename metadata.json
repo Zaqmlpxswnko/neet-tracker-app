@@ -1,0 +1,6 @@
+{
+  "name": "NEET 2028 Tracker",
+  "description": "Material 3 dark-mode NEET 2028 preparation tracker for Class 12 students recovering a Class 11 backlog, with a 70:30 weighted syllabus, prerequisite rescue queue, mock test log, JSON backup, and full runnable Flutter source.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
