@@ -1,3 +1,4 @@
+[neet-2028-tracker-apk.zip](https://github.com/user-attachments/files/36593544/neet-2028-tracker-apk.zip)
 # NEET 2028 Tracker
 
 A dark-mode Flutter mobile app designed for Class 12 students recovering a Class 11 backlog on the road to **NEET 2028** (May 7, 2028). It tracks syllabus progress using a **70:30 strategy** (70% Class 12, 30% Class 11), highlights prerequisite chapters in a dedicated rescue queue, logs 720-scale mock tests with mistake notes, and saves all data locally with JSON backup support.
