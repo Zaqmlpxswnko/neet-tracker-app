@@ -1,0 +1,43 @@
+name: Build Flutter APK
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: 'stable'
+
+      - name: Scaffold Flutter project and copy your code
+        run: |
+          flutter create --org com.zaid.neettracker neet_app
+          rm -rf neet_app/lib/*
+          cp -r flutter/lib/* neet_app/lib/
+          cd neet_app
+          flutter pub add shared_preferences
+
+      - name: Build Release APK
+        run: |
+          cd neet_app
+          flutter build apk --release
+
+      - name: Upload APK Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: neet-2028-tracker-apk
+          path: neet_app/build/app/outputs/flutter-apk/app-release.apk
